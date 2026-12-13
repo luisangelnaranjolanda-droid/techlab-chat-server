@@ -1,0 +1,5 @@
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY ServidorChat.jar /app/ServidorChat.jar
+EXPOSE 5000
+CMD ["java", "-jar", "/app/ServidorChat.jar"]
